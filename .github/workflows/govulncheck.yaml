@@ -49,7 +49,7 @@ jobs:
       # the scan. This is the version from go.mod, the same one that CI and
       # the Release workflow build the binaries with.
       - name: Set up Go
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           # CI, Lint and Test use the same cache key. They only run for pull
